@@ -1,0 +1,33 @@
+{
+ "n": 4531,
+ "name": "Dice & Luck in Games Organizer",
+ "function": "dice & luck in games organizer with cards, collections, records and shared responsibilities",
+ "palette": "#89ddff",
+ "layout": "dial",
+ "port": 45310,
+ "defaults": [
+  28.0,
+  7.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  21.0,
+  3.0,
+  21.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (dice experiments)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"68\" height=\"68\" rx=\"16\" fill=\"none\" stroke=\"#89ddff\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"44\" r=\"7\" fill=\"#89ddff\"/><circle cx=\"76\" cy=\"44\" r=\"7\" fill=\"#89ddff\"/><circle cx=\"60\" cy=\"60\" r=\"7\" fill=\"#89ddff\"/><circle cx=\"44\" cy=\"76\" r=\"7\" fill=\"#89ddff\"/><circle cx=\"76\" cy=\"76\" r=\"7\" fill=\"#89ddff\"/></svg>"
+}
